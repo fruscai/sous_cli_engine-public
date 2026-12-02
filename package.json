@@ -1,0 +1,26 @@
+{
+  "name": "sous_cli_engine",
+  "version": "1.0.0",
+  "description": "Basic state-dependent/reactive recipe engine. To be built out into a multi-modal vision-processing AI eventually",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "check": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fruscai/sous_cli_engine.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fruscai/sous_cli_engine/issues"
+  },
+  "homepage": "https://github.com/fruscai/sous_cli_engine#readme",
+  "devDependencies": {
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+
+# Private working data and operational evidence
+/.release-local/
+
+/DECISIONS.md
+
+/LOG.md
