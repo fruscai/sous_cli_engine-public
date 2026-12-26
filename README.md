@@ -9,12 +9,12 @@ Install Node.js 18 or newer and npm, then run from a local checkout:
 ```sh
 git clone https://github.com/fruscai/sous_cli_engine-public.git
 cd sous_cli_engine-public
-npm ci
+npm ci --ignore-scripts
 npm run dev
 npm run check
 ```
 
-The current entry point prints `Sous engine — not built yet.` The `check` command runs the TypeScript compiler without emitting files. The `test` script is a placeholder and intentionally exits unsuccessfully; there is no automated test suite in this snapshot. The commands have not been executed in this documentation review.
+The current entry point prints `Sous engine — not built yet.` The `check` command runs the TypeScript compiler without emitting files. The `test` script is a placeholder and intentionally exits unsuccessfully; there is no automated test suite in this snapshot. Verified in an isolated checkout with Node.js 26.5.0 and npm 11.17.0: lockfile install with lifecycle scripts disabled, `npm run check`, and `npm run dev` all succeeded. The program printed the expected placeholder. This verifies setup only, not cooking functionality.
 
 ## Layout
 
