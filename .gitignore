@@ -1,17 +1,22 @@
-node_modules/
-dist/
-build/
-.venv/
-__pycache__/
-*.pyc
+.DS_Store
+Thumbs.db
 
 .env
 .env.*
 !.env.example
+*.local.pem
+*.local.key
 
-# Private working data and operational evidence
+*.log
+
+node_modules/
+.npm-cache/
+coverage/
+
+dist/
+build/
+
+.venv/
+__pycache__/
+*.pyc
 /.release-local/
-
-/DECISIONS.md
-
-/LOG.md

@@ -28,3 +28,13 @@ To run a single exercise after installation: `npx tsx learning_modules/hello.ts`
 ## Limitations
 
 There is no camera integration, recipe state machine, speech interface, or published executable in this snapshot. Private development logs and decisions are not included.
+
+## Contributing
+
+Keep changes to the starter small enough to demonstrate from `src/index.ts`. Include the expected terminal output and run the type check. Add a repeatable example before describing a new cooking feature as available.
+
+From the repository root, run the following check in a POSIX shell.
+
+```sh
+npm ci --ignore-scripts --no-audit --no-fund && npm run check
+```
