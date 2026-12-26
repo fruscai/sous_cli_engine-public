@@ -1,23 +1,30 @@
-# sous_cli_engine
+# Sous CLI Engine
 
-A state dependent, reactive recipe engine, to be built out into a multimodal
-vision processing AI.
+A TypeScript learning project for a future state-dependent cooking assistant. The long-term idea is to use camera observations to provide proactive cooking guidance. This public snapshot is a **starter**, not a working recipe or vision engine: `src/index.ts` prints a placeholder message.
 
-The long term goal is an assistant that watches the cooking process through a
-phone camera and gives proactive guidance while you cook, rather than waiting to
-be asked. The AI observes and reports what it sees, and my own code validates
-that report and decides what to do about it.
+## Quick start
 
-This repository is a learning project first and a product second. I started
-programming on 2026-07-13, and LOG.md records what was done and learned each day
-from that point. COMMANDS.md is the command reference and DECISIONS.md holds the
-choices made and the reasoning behind them.
+Install Node.js 18 or newer and npm, then run from a local checkout:
 
-The exercises in learning_modules are TypeScript practice and are kept
-deliberately rather than deleted. The real engine code goes in src.
-
-```bash
-npm run dev      # run the engine
-npm run check    # typecheck only, which is the real safety check
-npx tsx <file>   # run any single .ts file
+```sh
+git clone https://github.com/fruscai/sous_cli_engine-public.git
+cd sous_cli_engine-public
+npm ci
+npm run dev
+npm run check
 ```
+
+The current entry point prints `Sous engine — not built yet.` The `check` command runs the TypeScript compiler without emitting files. The `test` script is a placeholder and intentionally exits unsuccessfully; there is no automated test suite in this snapshot. The commands have not been executed in this documentation review.
+
+## Layout
+
+- `src/index.ts`: current engine entry point.
+- `learning_modules/`: small TypeScript exercises; not product functionality.
+- `package.json` and `package-lock.json`: scripts and locked dependencies.
+- `tsconfig.json`: TypeScript configuration.
+
+To run a single exercise after installation: `npx tsx learning_modules/hello.ts`.
+
+## Limitations
+
+There is no camera integration, recipe state machine, speech interface, or published executable in this snapshot. Private development logs and decisions are not included.
