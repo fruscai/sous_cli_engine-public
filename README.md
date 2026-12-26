@@ -1,5 +1,7 @@
 # Sous CLI Engine
 
+[Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [Source history](https://github.com/fruscai/sous_cli_engine-public/commits/main/)
+
 A TypeScript learning project for a future state-dependent cooking assistant. The long-term idea is to use camera observations to provide proactive cooking guidance. This public snapshot is a **starter**, not a working recipe or vision engine: `src/index.ts` prints a placeholder message.
 
 ## Quick start
@@ -29,12 +31,16 @@ To run a single exercise after installation: `npx tsx learning_modules/hello.ts`
 
 There is no camera integration, recipe state machine, speech interface, or published executable in this snapshot. Private development logs and decisions are not included.
 
-## Contributing
+## Checking the starter without a camera
 
-Keep changes to the starter small enough to demonstrate from `src/index.ts`. Include the expected terminal output and run the type check. Add a repeatable example before describing a new cooking feature as available.
+[src/index.ts](src/index.ts) is the executable entry point. [package.json](package.json) maps `dev` to the TypeScript runner and `check` to the compiler. [tsconfig.json](tsconfig.json) defines compiler settings. The [learning modules](learning_modules) are reference material.
 
-From the repository root, run the following check in a POSIX shell.
+After the locked install in Quick start, run `npm run check` and then `npm run dev`. The compiler should exit successfully without producing a build directory. The development command prints `Sous engine — not built yet.` and exits.
 
-```sh
-npm ci --ignore-scripts --no-audit --no-fund && npm run check
-```
+**Troubleshooting.** If the runner is missing, confirm the shell is in the directory containing the lockfile and that development dependencies were installed. Use `npm ci --include=dev --ignore-scripts` there. The placeholder test command intentionally fails.
+
+## Source status
+
+**December 26, 2026.** The locked install, type check and development command passed. The entry point still prints a placeholder. There is no behavioral test suite.
+
+No GitHub release was published as of this check. Use the source history above to identify the revision you tested.
